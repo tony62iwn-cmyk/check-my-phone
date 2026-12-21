@@ -38,14 +38,25 @@ echo [7] A/B update:
 adb shell getprop ro.build.ab_update
 echo true = A/B phone
 echo.
-echo [8] Battery:
+echo [8] VNDK version:
+adb shell getprop ro.vndk.version
+echo GSI Android version should be same or newer than VNDK base.
+echo.
+echo [9] Dynamic partitions:
+adb shell getprop ro.boot.dynamic_partitions
+echo true = DSU possible
+echo.
+echo [10] Battery:
 adb shell dumpsys battery | findstr level
 echo.
-echo [9] Free storage:
+echo [11] Free storage:
 adb shell df /data
 echo.
 echo =====================================
-echo  Now reboot to bootloader and check:
+echo  VERDICT: Treble true + arm64 + A/B = arm64-ab GSI
+ echo  No-Slot = arm64-aonly GSI. Old patch GSI = DSU may fail.
+ echo.
+ echo  Now reboot to bootloader and check:
 echo  fastboot getvar current-slot
 echo  fastboot getvar unlocked
 echo =====================================

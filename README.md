@@ -12,6 +12,9 @@ Made by Tony (Sahil) (Sahil).
 - Architecture (arm64 or not)
 - Treble support
 - A/B update support
+- VNDK version
+- Dynamic partitions (DSU possible or not)
+- Compatibility verdict: which GSI type to choose
 - Battery level
 - Free storage
 
