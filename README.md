@@ -2,7 +2,7 @@
 
 One script to check everything before GSI, DSU or flashing.
 
-Made by Tony.
+Made by Tony (Sahil) (Sahil).
 
 ## It checks
 
